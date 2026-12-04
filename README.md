@@ -1,5 +1,7 @@
 # Movie Netflix Recommendation System
 
+![Find the next film Filter to unwatched dramas, then rank the remaining titles by rating. film: Orbit   ·   rating: 4.5](assets/project-illustration.jpg)
+
 **Portfolio project #7**  
 **Target roles:** Nearly all  
 **Suggested stack:** Python, scikit-learn
